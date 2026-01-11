@@ -69,15 +69,10 @@ export default function ImageGenerationForm() {
               name="prompt"
               render={({ field }) => (
                 <FormItem>
-                  <FormLabel>Type a prompt or upload file</FormLabel>
-                  <FormControl>
-                    <Textarea
-                      placeholder="Type yor prompt here...."
-                      {...field}
-                    />
-                  </FormControl>
+                  <FormLabel>Upload an image</FormLabel>
+
                   <Dropzone
-                    className=""
+                    className="w-200 h-64"
                     accept={{ "image/*": [] }}
                     maxFiles={10}
                     maxSize={1024 * 1024 * 10}
