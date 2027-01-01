@@ -1,10 +1,6 @@
-import ImageGenerationForm from "../components/ui/image-genration-form";
-import { Button } from "@/components/ui/button";
+import NatureLens from "@/components/nature-lens";
+import { stickersEnabled } from "@/server/gemini";
 
 export default function Home() {
-  return (
-    <main className="">
-      <ImageGenerationForm />;<Button variant="party">Party</Button>
-    </main>
-  );
+  return <NatureLens stickers={stickersEnabled()} />;
 }
